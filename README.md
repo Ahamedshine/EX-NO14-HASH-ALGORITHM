@@ -1,5 +1,5 @@
 # EX-NO14-HASH-ALGORITHM
-# Name: kanishk arya
+# Name: ahamed shine
 
 
 
